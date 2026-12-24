@@ -2,6 +2,7 @@
 
 ## Contents
 
+- [Unreleased (skill served by the MCP server)](#unreleased-skill-served-by-the-mcp-server)
 - [Unreleased (past versions for CLI 1.14.0)](#unreleased-past-versions-for-cli-1140)
 - [Unreleased (team workspaces for CLI 1.13.0)](#unreleased-team-workspaces-for-cli-1130)
 - [2026.10.07 (multi-file package for CLI 1.12.0)](#20261007-multi-file-package-for-cli-1120)
@@ -9,6 +10,13 @@
 - [Changes from the audit rebuild](#changes-from-the-audit-rebuild)
 - [Deviations kept on purpose](#deviations-kept-on-purpose)
 - [Release record](#release-record)
+
+## Unreleased (skill served by the MCP server)
+
+The hosted MCP server serves this folder as the skill `sharedrop` (GitLab sharedrop #477):
+
+- `references/mcp-and-rest.md`: which clients read the served skill and how to pick up a new
+  version. The GitHub and zip installs stay.
 
 ## Unreleased (past versions for CLI 1.14.0)
 

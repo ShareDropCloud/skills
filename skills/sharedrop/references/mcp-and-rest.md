@@ -102,6 +102,14 @@ Bearer `sd_` key:
 
 Per-client setup: https://sharedrop.cloud/dashboard/settings/mcp
 
+The server also serves this skill, as `skill://sharedrop/SKILL.md` with its reference files,
+always at the current version. Interactive Claude Code 2.1.331 or later reads it (2.1.347 or
+later through a claude.ai connector); `claude -p`, the Agent SDK and GitHub Actions do not.
+It is a beta feature, off on Team and Enterprise plans until an owner turns it on or until
+21 January 2027. To pick up a new version, reconnect the server with `/mcp`. Everyone else
+installs the skill from GitHub (`npx skills add ShareDropCloud/skills --skill sharedrop -g`)
+or from https://sharedrop.cloud/sharedrop-skill.zip; both still work.
+
 ## REST API
 
 The last resort, with neither a shell CLI nor MCP. Upload is a streamed three-step flow
