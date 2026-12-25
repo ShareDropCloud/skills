@@ -39,9 +39,9 @@ The CLI takes the first credential it finds, in this order:
 3. a `.env` file in the working directory (the CLI reads it; you do not need to)
 4. a key saved by `sharedrop login`
 
-- **Machine with a browser:** `sharedrop login` once. It opens the browser, mints a CLI
-  key and stores it in the OS config directory. It needs an interactive terminal, so an
-  agent usually asks the user to run it.
+- **Machine with a browser:** `sharedrop login` once. It opens the browser, which shows a
+  code to paste into the terminal, and stores the login in the OS config directory. It needs
+  an interactive terminal, so the user runs it and pastes the code themselves, never into a chat.
 - **Headless, CI or sandbox:** set `SHAREDROP_TOKEN=sd_...` from
   https://sharedrop.cloud/dashboard/settings/api-keys. Prefer an env var to `--token`,
   which puts the key in shell history and process lists.
