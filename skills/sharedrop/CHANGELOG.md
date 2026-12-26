@@ -2,6 +2,7 @@
 
 ## Contents
 
+- [Unreleased (personal links for CLI 1.17.0)](#unreleased-personal-links-for-cli-1170)
 - [Unreleased (skill served by the MCP server)](#unreleased-skill-served-by-the-mcp-server)
 - [Unreleased (past versions for CLI 1.14.0)](#unreleased-past-versions-for-cli-1140)
 - [Unreleased (team workspaces for CLI 1.13.0)](#unreleased-team-workspaces-for-cli-1130)
@@ -10,6 +11,20 @@
 - [Changes from the audit rebuild](#changes-from-the-audit-rebuild)
 - [Deviations kept on purpose](#deviations-kept-on-purpose)
 - [Release record](#release-record)
+
+## Unreleased (personal links for CLI 1.17.0)
+
+Teaches personal links and other recent changes (GitLab sharedrop #502):
+
+- SKILL.md `## Share, disappearing links and folders`: `sharedrop personal-link`, how to
+  report an open, the `page.viewed` alert and the Slack mention ID, the share status that is
+  always `pending`, and the limit of 2,000 folders. `## When a command fails`: the folder
+  limit, the 20 second processing limit, and the "not found" screen with Sign in.
+- `references/cli-reference.md`: every `personal-link` command, flag and JSON field, checked
+  against the 1.17.0 source.
+- Limits: 2,000 inline images a file, 10 MB for a processed page, 5,000 personal links a page, and
+  20 unnamed view alerts an hour. `trash list` shows everything from CLI 1.17.0.
+- `references/mcp-and-rest.md`: the six personal link and opens tools, and the REST routes.
 
 ## Unreleased (skill served by the MCP server)
 

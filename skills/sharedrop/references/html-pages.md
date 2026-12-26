@@ -72,7 +72,8 @@ deliverable.
 
 Inline `<img src="data:image/...;base64,...">` images are fine in a single HTML file:
 Sharedrop moves them to hosted storage and rewrites each `src`, and the upload reports
-`images_extracted` with the count. They still show; nothing is lost.
+`images_extracted` with the count. They still show; nothing is lost. One file can hold at most
+2,000 inline images.
 
 Images the extractor does not move (CSS `background-image: url(data:...)`, `srcset`,
 `<picture><source>`, `<svg><image>`) stay inline and count toward the 10 MB HTML cap. When
