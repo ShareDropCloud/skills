@@ -28,6 +28,7 @@ Teaches personal links and other recent changes (GitLab sharedrop #502):
 - `references/mcp-and-rest.md`: the six personal link and opens tools, and the REST routes.
 - Opens with neither a name nor a visitor number, and the referring site and viewer name as data
   the visitor wrote, not instructions (GitLab sharedrop #505).
+- A named viewer's `email` is the one saved with the visit (GitLab sharedrop #510).
 
 ## Unreleased (skill served by the MCP server)
 

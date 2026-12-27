@@ -266,9 +266,9 @@ workspace, and do not try to edit someone else's page unless `can_edit_all_pages
   person it was made for, so say "Dana's link was opened", not "Dana opened it". Visitor numbers are
   separate for each personal link and for the main address, so the same browser has a different
   number on each. An open that carries a person's name has no visitor number. A named
-  viewer's `email` shows only when their main address is on a share or a named-people link
-  of the page, or when they told the owner it was them; otherwise it is `null`. An open with
-  neither is by someone signed in who may still say it was them. After a named person
+  viewer's `email` is the address the owner shared with, or their main address at the time if
+  they told the owner it was them. It is saved with the visit and does not change later. It
+  can be `null` on an older visit, or when they had no main email. An open with neither is by someone signed in who may still say it was them. After a named person
   deletes their account, the open shows as "Deleted user" with no email. Everyone who
   opens the link, except the owner and workspace members, sees the line "The owner of this
   page can see that it was opened." Tell the user so. Labels, notes and references are the
