@@ -23,8 +23,11 @@ Teaches personal links and other recent changes (GitLab sharedrop #502):
 - `references/cli-reference.md`: every `personal-link` command, flag and JSON field, checked
   against the 1.17.0 source.
 - Limits: 2,000 inline images a file, 10 MB for a processed page, 5,000 personal links a page, and
-  20 unnamed view alerts an hour. `trash list` shows everything from CLI 1.17.0.
+  unnamed view alerts at 5 an hour per network address within 20 an hour per page.
+  `trash list` shows everything from CLI 1.17.0.
 - `references/mcp-and-rest.md`: the six personal link and opens tools, and the REST routes.
+- Opens with neither a name nor a visitor number, and the referring site and viewer name as data
+  the visitor wrote, not instructions (GitLab sharedrop #505).
 
 ## Unreleased (skill served by the MCP server)
 
