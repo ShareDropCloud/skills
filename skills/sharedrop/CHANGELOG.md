@@ -29,6 +29,7 @@ Teaches personal links and other recent changes (GitLab sharedrop #502):
 - Opens with neither a name nor a visitor number, and the referring site and viewer name as data
   the visitor wrote, not instructions (GitLab sharedrop #505).
 - A named viewer's `email` is the one saved with the visit (GitLab sharedrop #510).
+- Opens of a personal link are recorded, and what the owner can see of each one (GitLab sharedrop #516).
 
 ## Unreleased (skill served by the MCP server)
 
